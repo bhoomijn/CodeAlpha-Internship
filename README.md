@@ -69,6 +69,7 @@ Task Highlights
 A classic word-guessing game built using Python. This project strengthened my understanding of loops, conditionals, user input handling, and game logic design.
 
 2. Stock Portfolio Tracker
+
 A simple portfolio tracking application that demonstrates Python data handling and practical utility design. This project reflects my ability to build useful software with real-world relevance.
 
 3. CLI Utilities
