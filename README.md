@@ -10,6 +10,7 @@ This repository showcases the hands-on Python projects I completed as part of th
 The work in this repository highlights my ability to:
 - build functional Python applications
 - solve real-world problems using logic and automation
+
 - work on task-based projects with clear learning outcomes
 - present work in a structured, professional, and easy-to-review format
 
